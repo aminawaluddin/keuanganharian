@@ -1,0 +1,43 @@
+<section class="mx-auto max-w-3xl space-y-6">
+  <div>
+    <p class="text-sm font-medium text-slate-500">Form transaksi</p>
+    <h1 id="transaction-form-title" class="mt-1 text-2xl font-semibold text-slate-950">Tambah Transaksi</h1>
+  </div>
+
+  <form id="transaction-form" class="space-y-5 rounded-lg border border-slate-200 bg-white p-5 shadow-sm">
+    <div class="grid gap-4 md:grid-cols-2">
+      <label class="space-y-2 text-sm font-medium text-slate-700">
+        <span>Tipe Transaksi</span>
+        <select id="transaction-type" class="w-full rounded-xl border border-slate-200 px-4 py-2">
+          <option value="income">Pemasukan</option>
+          <option value="expense">Pengeluaran</option>
+        </select>
+      </label>
+      <label class="space-y-2 text-sm font-medium text-slate-700">
+        <span>Nominal</span>
+        <input id="transaction-amount" type="number" min="1" required class="w-full rounded-xl border border-slate-200 px-4 py-2" />
+      </label>
+      <label class="space-y-2 text-sm font-medium text-slate-700">
+        <span>Kategori</span>
+        <select id="transaction-category" required class="w-full rounded-xl border border-slate-200 px-4 py-2"></select>
+      </label>
+      <label class="space-y-2 text-sm font-medium text-slate-700">
+        <span>Metode Pembayaran</span>
+        <select id="transaction-payment" required class="w-full rounded-xl border border-slate-200 px-4 py-2"></select>
+      </label>
+      <label class="space-y-2 text-sm font-medium text-slate-700">
+        <span>Tanggal</span>
+        <input id="transaction-date" type="date" required class="w-full rounded-xl border border-slate-200 px-4 py-2" />
+      </label>
+    </div>
+    <label class="block space-y-2 text-sm font-medium text-slate-700">
+      <span>Catatan</span>
+      <textarea id="transaction-note" rows="4" class="w-full rounded-xl border border-slate-200 px-4 py-2"></textarea>
+    </label>
+    <div class="flex flex-wrap justify-end gap-2">
+      <button id="transaction-cancel" type="button" class="rounded-xl border border-slate-200 px-4 py-2 text-sm font-semibold text-slate-700">Batalkan</button>
+      <button id="transaction-reset" type="reset" class="rounded-xl border border-slate-200 px-4 py-2 text-sm font-semibold text-slate-700">Reset</button>
+      <button id="transaction-submit" type="submit" class="rounded-xl bg-emerald-600 px-4 py-2 text-sm font-semibold text-white">Simpan Transaksi</button>
+    </div>
+  </form>
+</section>

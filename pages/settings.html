@@ -1,0 +1,43 @@
+<section class="mx-auto max-w-3xl space-y-6">
+  <div>
+    <p class="text-sm font-medium text-slate-500">Preferensi bisnis</p>
+    <h1 class="mt-1 text-2xl font-semibold text-slate-950">Pengaturan</h1>
+  </div>
+  <form id="settings-form" class="space-y-5 rounded-lg border border-slate-200 bg-white p-5 shadow-sm">
+    <label class="block space-y-2 text-sm font-medium text-slate-700">
+      <span>Nama Bisnis</span>
+      <input id="business-name" class="w-full rounded-xl border border-slate-200 px-4 py-2" />
+    </label>
+    <div class="grid gap-4 md:grid-cols-2">
+      <label class="space-y-2 text-sm font-medium text-slate-700">
+        <span>Mata Uang</span>
+        <select id="currency" class="w-full rounded-xl border border-slate-200 px-4 py-2">
+          <option value="IDR">IDR</option>
+          <option value="USD">USD</option>
+        </select>
+      </label>
+      <label class="space-y-2 text-sm font-medium text-slate-700">
+        <span>Format Tanggal</span>
+        <select id="date-format" class="w-full rounded-xl border border-slate-200 px-4 py-2">
+          <option value="DD/MM/YYYY">DD/MM/YYYY</option>
+          <option value="YYYY-MM-DD">YYYY-MM-DD</option>
+        </select>
+      </label>
+      <label class="space-y-2 text-sm font-medium text-slate-700">
+        <span>Target Saldo Bulanan</span>
+        <input id="monthly-target" type="number" class="w-full rounded-xl border border-slate-200 px-4 py-2" />
+      </label>
+      <label class="space-y-2 text-sm font-medium text-slate-700">
+        <span>Tema Tampilan</span>
+        <select id="theme" class="w-full rounded-xl border border-slate-200 px-4 py-2">
+          <option value="light">Light</option>
+          <option value="compact">Compact</option>
+        </select>
+      </label>
+    </div>
+    <div class="flex flex-wrap justify-end gap-2">
+      <button id="settings-reset" type="button" class="rounded-xl border border-slate-200 px-4 py-2 text-sm font-semibold text-slate-700">Reset</button>
+      <button type="submit" class="rounded-xl bg-emerald-600 px-4 py-2 text-sm font-semibold text-white">Simpan Pengaturan</button>
+    </div>
+  </form>
+</section>
